@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SkyCast — Weather Forecast</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <h1>🌤️ SkyCast</h1>
+    <div class="controls">
+      <input id="q" placeholder="🔍 Search city">
+      <button class="btn" id="geo">📍 Location</button>
+      <label class="toggle"><input type="checkbox" id="unit"> °F</label>
+    </div>
+  </header>
+
+  <div id="status" class="status hidden">Loading...</div>
+
+  <!-- Current weather -->
+  <section class="card current">
+    <div class="main-temp">
+      <span id="temp">--</span>°
+    </div>
+    <div class="place" id="place">—</div>
+    <div class="desc" id="desc">—</div>
+    <div class="metrics">
+      <div class="metric">Feels <span id="feels">--</span>°</div>
+      <div class="metric">Humidity <span id="humid">--%</span></div>
+      <div class="metric">Wind <span id="wind">--</span></div>
+    </div>
+  </section>
+
+  <!-- Hourly forecast -->
+  <section class="card">
+    <h3>🌙 Next 12 Hours</h3>
+    <div id="hours" class="forecast-row"></div>
+  </section>
+
+  <!-- 7-day forecast -->
+  <section class="card">
+    <h3>📅 7-Day Forecast</h3>
+    <div id="days" class="forecast-grid"></div>
+  </section>
+
+  <footer>
+    <p>⚡ Designed by Divankar | Designed with ❤️</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
